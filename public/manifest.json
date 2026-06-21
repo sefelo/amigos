@@ -1,0 +1,7 @@
+{
+  "name": "amigos-pos",
+  "version": "1.0.0",
+  "description": "Amigos Snack POS",
+  "main": "dist-electron/main.js",
+  "private": true
+}
